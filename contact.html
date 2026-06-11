@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Book | Bean & Brew Specialty Coffee</title>
+  <link rel="icon" href="../Images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-PsH8tuL2HbH3X699bT1K5Pz5Y21s5Z1p8V6l3M2eQ1W4WJ" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar" id="main-nav">
+      <a href="../index.html" class="logo" id="nav-logo">
+        <img src="../Images/logo.png" alt="Bean and Brew Logo">
+        <span>Bean & Brew</span>
+      </a>
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </label>
+      <ul class="nav-menu">
+        <li><a href="../index.html" class="nav-link">Home</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="about.html" class="nav-link">Our Story</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact & Book</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Page Title Banner -->
+    <section class="section-container specific">
+      <span class="specificSpan">Join Us In Person</span>
+      <h1 class="specificH1">Contact & Table Bookings</h1>
+      <p class="specificP">Have a question or want to lock down the best window seat for remotework? Drop us a line or complete our quick booking reservation form.</p>
+    </section>
+
+    <section class="section-container" id="contact-content">
+      <div class="contact-grid">
+        <div class="contact-form-container">
+          <h3 class="contact-form-title">Book a Table</h3>
+
+          <!-- FORM ELEMENT: Action specifies target page, method handles transfer type -->
+          <form action="#" method="POST">
+            <!-- Text Input: Name -->
+            <div class="form-group">
+              <label for="full-name" class="required">Full Name</label>
+              <input type="text" id="full-name" name="name" class="form-control" placeholder="Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email-address" class="required">Email Address</label>
+              <input type="email" id="email-address" name="email" class="form-control" placeholder="jane@example.com"
+                required>
+            </div>
+            <!-- Tel Input with type="tel" validation -->
+            <div class="form-group">
+              <label for="phone-number">Phone Number</label>
+              <input type="tel" id="phone-number" name="phone" class="form-control" placeholder="e.g. 07123456789">
+            </div>
+            <div class="form-group">
+              <label for="booking-date" class="required">Booking Date</label>
+              <input type="date" id="booking-date" name="date" class="form-control" required>
+            </div>
+            <!-- Time Input with type="time" selection -->
+            <div class="form-group">
+              <label for="booking-time" class="required">Booking Time</label>
+              <input type="time" id="booking-time" name="time" class="form-control" required>
+            </div>
+            <!-- Dropdown selector: Select tag -->
+            <div class="form-group">
+              <label for="guest-count" class="required">Number of Guests</label>
+              <select id="guest-count" name="guests" class="form-control" required>
+                <option value="" disabled selected>Select headcount</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5+">5+ People (Group booking)</option>
+              </select>
+            </div>
+
+            <!-- Button: Submit Action -->
+            <button type="submit" class="btn btn-primary submit">Confirm Reservation</button>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h3>Bean & Brew</h3>
+        <p>Your daily dose of craftsmanship, community, and
+          caffeine. Serving specialty coffee daily.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>Hours</h3>
+        <ul class="footer-links">
+          <li>Monday - Friday: 7:00 AM - 6:00 PM</li>
+          <li>Saturday: 8:00 AM - 7:00 PM</li>
+          <li>Sunday: 8:00 AM - 5:00 PM</li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact & Reservations</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Bean & Brew Coffee Shop. All rights reserved. Created for HTML & CSS Course Demonstration.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
